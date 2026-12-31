@@ -19,7 +19,7 @@ SINGLE_PAGE = True  # True = one big page at a time (best for mobile); False = t
 SOUND_FILE = Path("ElevenLabs_The_gentle_shuffle_of_paper_moving_in_a_serene_space.mp3")
 
 # Welcome screen shown in front of the book. The book opens when the button is clicked.
-WELCOME_TITLE = "Digital Compendium of Legislation on Coastal Zone Management of India"
+WELCOME_TITLE = "Digital Compendium of Waste Governance rules & regulations"
 WELCOME_SUBTITLE = "Institute for Ocean Management, Anna University, Chennai"
 WELCOME_HINT = "Swipe, tap the edges, or use the arrow keys to turn pages"
 BUTTON_TEXT = "Tour of Digital Flipbook"
